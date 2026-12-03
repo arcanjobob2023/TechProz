@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Política de Segurança da Informação da TechProz Inc.">
+  <title>PSI | TechProz Inc.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <!-- ===== CABEÇALHO ===== -->
+  <header class="topbar">
+    <a href="#inicio" class="logo">
+      <span class="logo-icon">◆</span> TechProz <span class="logo-tag">PSI</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#cenario">Cenário</a>
+      <a href="#principios">Princípios</a>
+      <a href="#politica">Política</a>
+      <a href="#incidentes">Incidentes</a>
+      <a href="#ferramentas">Ferramentas</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <p class="eyebrow">Documento oficial · Versão 1.0</p>
+      <h1>Política de Segurança da Informação</h1>
+      <p class="lead">
+        Diretrizes da <strong>TechProz Inc.</strong> para proteger dados de clientes, projetos
+        e sistemas internos contra ataques cibernéticos. Baseadas na ISO/IEC 27001 e 27002,
+        no NIST Cybersecurity Framework, nos CIS Controls e na LGPD (Lei 13.709/2018).
+      </p>
+      <div class="hero-actions">
+        <a href="#politica" class="btn btn-primary">Ler a política</a>
+        <a href="#ferramentas" class="btn btn-ghost">Testar minha senha</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="13">0</span><span>diretrizes</span></div>
+      <div class="stat"><span class="stat-num" data-target="3">0</span><span>cópias de backup (3-2-1)</span></div>
+      <div class="stat"><span class="stat-num" data-target="100">0</span><span>% dos acessos com MFA</span></div>
+    </div>
+  </section>
+
+  <main>
+    <!-- ===== CENÁRIO ===== -->
+    <section class="section" id="cenario">
+      <h2 class="section-title"><span>01</span> O cenário</h2>
+      <div class="grid-2">
+        <div class="card">
+          <h3>O que aconteceu</h3>
+          <p>
+            Um grupo de hackers tentou invadir os servidores da TechProz Inc. para roubar informações
+            confidenciais de clientes e projetos e causar danos ao negócio. As defesas impediram
+            a invasão completa, mas a tentativa mostrou que a empresa está na mira e que outros
+            ataques podem vir.
+          </p>
+        </div>
+        <div class="card">
+          <h3>O que esta política resolve</h3>
+          <p>
+            Ela define regras claras, papéis e controles técnicos para <strong>prevenir</strong>,
+            <strong>detectar</strong>, <strong>responder</strong> e <strong>se recuperar</strong>
+            de incidentes. Vale para todos os colaboradores, estagiários, terceiros e
+            fornecedores que acessam ativos da empresa.
+          </p>
+        </div>
+      </div>
+
+      <h3 class="sub">Principais ameaças consideradas</h3>
+      <div class="threats">
+        <div class="threat"><span>🎣</span><b>Phishing</b><small>E-mails e mensagens falsas para roubar credenciais</small></div>
+        <div class="threat"><span>🔒</span><b>Ransomware</b><small>Sequestro de dados mediante resgate</small></div>
+        <div class="threat"><span>🔑</span><b>Força bruta</b><small>Tentativas automatizadas de adivinhar senhas</small></div>
+        <div class="threat"><span>🕳️</span><b>Exploração de falhas</b><small>Sistemas sem atualização de segurança</small></div>
+        <div class="threat"><span>👤</span><b>Ameaça interna</b><small>Abuso de acesso ou descuido de colaboradores</small></div>
+        <div class="threat"><span>💾</span><b>Vazamento por dispositivos</b><small>Notebooks perdidos, pendrives, celulares</small></div>
+      </div>
+    </section>
+
+    <!-- ===== PRINCÍPIOS ===== -->
+    <section class="section alt" id="principios">
+      <h2 class="section-title"><span>02</span> Princípios da segurança</h2>
+      <div class="grid-3">
+        <div class="card pillar">
+          <div class="pillar-icon">C</div>
+          <h3>Confidencialidade</h3>
+          <p>Só quem tem autorização acessa a informação.</p>
+        </div>
+        <div class="card pillar">
+          <div class="pillar-icon">I</div>
+          <h3>Integridade</h3>
+          <p>A informação não é alterada sem autorização e continua correta e completa.</p>
+        </div>
+        <div class="card pillar">
+          <div class="pillar-icon">D</div>
+          <h3>Disponibilidade</h3>
+          <p>A informação está acessível quando quem tem autorização precisa dela.</p>
+        </div>
+      </div>
+      <div class="grid-2 mt">
+        <div class="card">
+          <h3>Defesa em profundidade</h3>
+          <p>Várias camadas de proteção se sobrepõem. Se uma falhar, as outras continuam protegendo.</p>
+        </div>
+        <div class="card">
+          <h3>Zero Trust</h3>
+          <p>"Nunca confie, sempre verifique." Todo acesso é autenticado e autorizado, mesmo dentro da rede da empresa.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== POLÍTICA ===== -->
+    <section class="section" id="politica">
+      <h2 class="section-title"><span>03</span> Diretrizes da política</h2>
+      <p class="section-intro">
+        Clique em cada diretriz para ver as regras e a justificativa da equipe.
+      </p>
+
+      <div class="filter" id="filter">
+        <button class="chip active" data-cat="todas">Todas</button>
+        <button class="chip" data-cat="pessoas">Pessoas</button>
+        <button class="chip" data-cat="tecnologia">Tecnologia</button>
+        <button class="chip" data-cat="processos">Processos</button>
+      </div>
+
+      <div class="accordion" id="accordion">
+
+        <!-- 1 -->
+        <article class="acc-item" data-cat="processos">
+          <button class="acc-head"><span class="acc-num">3.1</span> Classificação da informação <span class="acc-tag">Processos</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Toda informação recebe um rótulo: <b>Pública</b>, <b>Interna</b>, <b>Confidencial</b> ou <b>Restrita</b>.</li>
+                <li>Dados de clientes e código-fonte de projetos são, no mínimo, <b>Confidenciais</b>.</li>
+                <li>Informação Restrita (chaves criptográficas, dados pessoais sensíveis, contratos estratégicos) só pode ser acessada com aprovação formal do gestor responsável.</li>
+                <li>Cada ativo tem um <b>proprietário</b>, que responde pela classificação e pelas permissões de acesso.</li>
+                <li>Mídias e documentos descartados passam por destruição segura (trituração ou apagamento certificado).</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Ninguém protege o que não sabe que tem. Com a classificação, a empresa gasta mais esforço onde o risco é maior, ou seja, nos dados de clientes e nos projetos que os atacantes tentaram roubar. A ISO 27002 recomenda esse controle, e ele ajuda a cumprir a LGPD.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="acc-item" data-cat="tecnologia">
+          <button class="acc-head"><span class="acc-num">3.2</span> Senhas seguras <span class="acc-tag">Tecnologia</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Mínimo de <b>12 caracteres</b> para usuários e <b>16</b> para contas administrativas. Frases-senha são recomendadas.</li>
+                <li>Senhas novas são comparadas com listas de senhas vazadas e de senhas comuns, e as que aparecerem nessas listas são recusadas.</li>
+                <li>Proibido reutilizar a senha corporativa em serviços pessoais e proibido compartilhar senhas.</li>
+                <li>A troca é obrigatória quando houver suspeita de comprometimento. Não existe troca periódica forçada sem motivo.</li>
+                <li>A conta é bloqueada temporariamente após 5 tentativas erradas seguidas.</li>
+                <li>Todos usam o <b>gerenciador de senhas corporativo</b> homologado.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Credenciais fracas ou vazadas são uma das portas de entrada mais usadas em ataques. Seguimos o NIST SP 800-63B: o tamanho da senha protege mais do que exigir símbolos, e a troca forçada a cada X dias leva as pessoas a criar senhas previsíveis ("Senha@01", "Senha@02"). O bloqueio após tentativas erradas impede força bruta, e o gerenciador permite ter senhas únicas e longas sem precisar decorar todas.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="acc-item" data-cat="tecnologia">
+          <button class="acc-head"><span class="acc-num">3.3</span> Autenticação de dois fatores (MFA) <span class="acc-tag">Tecnologia</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>MFA é <b>obrigatório</b> em e-mail, VPN, acesso remoto, sistemas em nuvem, repositórios de código e painéis administrativos.</li>
+                <li>Fatores aceitos, do mais forte para o mais fraco: chave física FIDO2/passkey, aplicativo autenticador (TOTP/push com número) e, só como contingência, SMS.</li>
+                <li>Contas privilegiadas (administradores) devem usar chave física FIDO2.</li>
+                <li>Pedidos de aprovação de MFA que o colaborador não iniciou devem ser negados e reportados na hora à equipe de segurança.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Mesmo que um atacante roube a senha, ele não entra sem o segundo fator. O MFA é uma das medidas que mais reduzem o risco de invasão de contas. Preferimos FIDO2 porque ele resiste a phishing, e restringimos o SMS por causa do risco de clonagem de chip (SIM swap). A regra de negar pedidos não solicitados evita a "fadiga de MFA", quando o atacante manda notificações sem parar até a vítima aprovar uma.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="acc-item" data-cat="tecnologia">
+          <button class="acc-head"><span class="acc-num">3.4</span> Criptografia <span class="acc-tag">Tecnologia</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li><b>Em repouso:</b> discos de notebooks, desktops e servidores com criptografia completa (BitLocker, FileVault ou LUKS). Bancos de dados com dados de clientes criptografados (AES-256).</li>
+                <li><b>Em trânsito:</b> todo tráfego usa TLS 1.2 ou superior (preferência por TLS 1.3). Protocolos inseguros (HTTP, FTP, Telnet) são proibidos.</li>
+                <li>Senhas armazenadas apenas como hash forte com sal (Argon2, bcrypt).</li>
+                <li>Chaves criptográficas ficam em cofre de chaves (KMS/HSM), com rotação documentada. Nunca ficam no código-fonte.</li>
+                <li>Arquivos Confidenciais enviados para fora da empresa vão criptografados.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Se um atacante conseguir copiar dados, ou se um notebook for perdido, a criptografia faz com que o conteúdo seja inútil sem a chave. Na prática, isso transforma um vazamento grave num incidente controlado. A LGPD (art. 46) exige medidas técnicas de proteção dos dados pessoais, e a criptografia é a principal delas.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="acc-item" data-cat="processos">
+          <button class="acc-head"><span class="acc-num">3.5</span> Controle de acesso <span class="acc-tag">Processos</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li><b>Privilégio mínimo:</b> cada pessoa recebe só o acesso necessário para sua função.</li>
+                <li>Permissões são concedidas por <b>perfis/cargos (RBAC)</b>, nunca individualmente sem justificativa.</li>
+                <li>Contas administrativas são separadas das contas de uso diário. Ninguém navega na internet ou lê e-mail com conta de administrador.</li>
+                <li>Acessos são <b>revisados a cada trimestre</b> pelos gestores.</li>
+                <li>No desligamento, todos os acessos são revogados <b>no mesmo dia</b>. Mudanças de cargo disparam revisão imediata.</li>
+                <li>Acesso físico ao datacenter e às salas técnicas é feito por crachá e registrado.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Quando um atacante entra numa conta, ele herda as permissões dela. Com privilégio mínimo, uma conta invadida dá acesso a pouca coisa, e fica mais difícil se movimentar lateralmente até os servidores. A revisão periódica e a revogação imediata eliminam "contas fantasmas" de ex-colaboradores, que costumam ser exploradas em ataques.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="acc-item" data-cat="tecnologia">
+          <button class="acc-head"><span class="acc-num">3.6</span> Backups regulares <span class="acc-tag">Tecnologia</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Regra <b>3-2-1-1</b>: 3 cópias dos dados, em 2 mídias diferentes, 1 fora da empresa e 1 <b>imutável ou offline</b>.</li>
+                <li>Sistemas críticos: backup incremental <b>diário</b> e completo <b>semanal</b>. Bancos de dados com backup de log contínuo.</li>
+                <li>Os backups são criptografados e ficam numa rede separada, com credenciais próprias.</li>
+                <li>Um <b>teste de restauração</b> é feito todo mês, e o resultado fica registrado.</li>
+                <li>Tempo de recuperação (RTO) e perda máxima de dados (RPO) estão definidos para cada sistema crítico.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>O backup é a última linha de defesa contra ransomware e destruição de dados, um dos objetivos declarados dos atacantes. O ransomware moderno procura e criptografa também os backups conectados à rede, por isso exigimos uma cópia imutável ou offline. Backup que nunca foi testado não dá garantia nenhuma, então o teste mensal confirma que é possível voltar a operar.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="acc-item" data-cat="pessoas">
+          <button class="acc-head"><span class="acc-num">3.7</span> Treinamento e conscientização <span class="acc-tag">Pessoas</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Treinamento obrigatório na <b>admissão</b> e reciclagem <b>anual</b>, com assinatura do termo de ciência desta política.</li>
+                <li><b>Simulações de phishing</b> todo mês. Quem cair recebe um microtreinamento, sem punição.</li>
+                <li>Conteúdo trimestral curto sobre golpes atuais (engenharia social, deepfake de voz, QR codes falsos).</li>
+                <li>Treinamento específico para TI, desenvolvedores (desenvolvimento seguro, OWASP Top 10) e gestores.</li>
+                <li>Canal simples para reportar e-mails suspeitos (botão "Reportar phishing").</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>A maioria dos ataques bem-sucedidos começa com uma pessoa enganada, e a tecnologia sozinha não segura isso. Colaboradores treinados viram "sensores humanos", que reconhecem e reportam ataques cedo. Escolhemos uma abordagem educativa, sem punição nas simulações, porque o medo leva as pessoas a esconder erros, e um erro escondido atrasa a resposta a um incidente real.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="acc-item" data-cat="pessoas">
+          <button class="acc-head"><span class="acc-num">3.8</span> Dispositivos pessoais (BYOD) <span class="acc-tag">Pessoas</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Dispositivo pessoal só acessa recursos corporativos depois de <b>cadastrado</b> e com <b>MDM/MAM</b> instalado (perfil de trabalho separado).</li>
+                <li>Requisitos mínimos: sistema atualizado, bloqueio de tela com PIN ou biometria, criptografia ativa e aparelho sem root/jailbreak.</li>
+                <li>Pelo dispositivo pessoal só é permitido acessar e-mail, chat e aplicativos aprovados. <b>Dados Confidenciais e Restritos não podem ser baixados</b> para ele.</li>
+                <li>Em caso de perda, roubo ou desligamento, a empresa pode apagar <b>apenas a área corporativa</b>, sem mexer nos dados pessoais.</li>
+                <li>Dispositivos pessoais não se conectam à rede interna. Usam rede Wi-Fi de visitantes isolada.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Proibir celulares pessoais é irreal, e a proibição acaba gerando uso escondido (shadow IT). A empresa não controla esses aparelhos, que podem ter malware. A solução equilibrada é permitir o acesso com isolamento: o perfil de trabalho separa os dados corporativos, e a rede de visitantes impede que um aparelho infectado alcance os servidores. O apagamento seletivo respeita a privacidade do colaborador, o que está alinhado à LGPD.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="acc-item" data-cat="tecnologia">
+          <button class="acc-head"><span class="acc-num">3.9</span> Dispositivos corporativos <span class="acc-tag">Tecnologia</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Todo equipamento fica registrado no <b>inventário de ativos</b> e é gerenciado centralmente (GPO/Intune/MDM).</li>
+                <li>Antivírus/<b>EDR</b>, firewall local e criptografia de disco ficam sempre ativos, e o usuário não consegue desligá-los.</li>
+                <li>Usuários <b>não são administradores locais</b>. Instalação de software só pelo catálogo aprovado.</li>
+                <li>Pendrives e armazenamento USB ficam <b>bloqueados por padrão</b>. Exceções precisam de justificativa e aprovação.</li>
+                <li>Tela bloqueia automaticamente após 5 minutos sem uso. Equipamento nunca fica sem supervisão em locais públicos.</li>
+                <li>Equipamentos devolvidos ou descartados passam por apagamento seguro.</li>
+                <li>Uso dos equipamentos apenas para fins profissionais, conforme o termo de responsabilidade.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Cada estação de trabalho é uma possível porta de entrada. Sem permissão de administrador, a maior parte dos malwares não consegue se instalar. O EDR detecta comportamentos suspeitos que o antivírus tradicional deixa passar. O bloqueio de USB evita tanto a entrada de malware quanto a saída de dados roubados. Já o inventário vem antes de tudo: o CIS Controls coloca "conhecer seus ativos" como o controle nº 1.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="acc-item" data-cat="tecnologia">
+          <button class="acc-head"><span class="acc-num">3.10</span> Segurança de rede e servidores <span class="acc-tag">Tecnologia</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Rede <b>segmentada</b> (VLANs): usuários, servidores, backups, visitantes e IoT ficam separados, com firewall entre eles.</li>
+                <li>Firewall de próxima geração com IPS no perímetro. Por padrão todo tráfego é negado e só o necessário é liberado.</li>
+                <li>Acesso remoto apenas por <b>VPN com MFA</b> ou ZTNA. Nenhuma porta de administração (RDP, SSH) exposta na internet.</li>
+                <li>Servidores passam por <b>hardening</b> (serviços desnecessários desligados, configuração segura padrão).</li>
+                <li>Aplicações web expostas protegidas por WAF.</li>
+                <li>E-mail com filtros antispam/antimalware e SPF, DKIM e DMARC configurados.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>O ataque à TechProz mirou os servidores. A segmentação funciona como as divisórias à prova d'água de um navio: se uma área for comprometida, o atacante não chega ao resto. RDP exposto na internet é uma das principais portas de entrada de ransomware. O DMARC impede que criminosos enviem e-mails se passando pelo domínio da empresa para enganar clientes.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="acc-item" data-cat="processos">
+          <button class="acc-head"><span class="acc-num">3.11</span> Atualizações e gestão de vulnerabilidades <span class="acc-tag">Processos</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Patches de segurança aplicados conforme a severidade: <b>críticos em até 72h</b>, altos em 15 dias e demais em 30 dias.</li>
+                <li><b>Varredura de vulnerabilidades</b> mensal em toda a infraestrutura.</li>
+                <li><b>Teste de invasão (pentest)</b> externo anual e após mudanças significativas.</li>
+                <li>Sistemas sem suporte do fabricante (fim de vida) são substituídos ou isolados.</li>
+                <li>Código passa por revisão e análise automatizada (SAST e dependências) antes de ir para produção.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Assim que uma falha é divulgada, os atacantes começam a explorá-la, às vezes em poucas horas. Prazos curtos para falhas críticas fecham essa janela. O pentest mostra a empresa pelos olhos de um atacante e revela brechas antes que os hackers que já tentaram uma vez as encontrem.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 12 -->
+        <article class="acc-item" data-cat="processos">
+          <button class="acc-head"><span class="acc-num">3.12</span> Monitoramento e registro (logs) <span class="acc-tag">Processos</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Logs de autenticação, firewall, servidores e aplicações críticas são centralizados num <b>SIEM</b>.</li>
+                <li>Logs guardados por no mínimo <b>12 meses</b>, protegidos contra alteração.</li>
+                <li>Alertas automáticos para: logins de locais incomuns, várias falhas de senha, criação de contas administrativas e transferências volumosas de dados.</li>
+                <li>Relógios de todos os sistemas sincronizados (NTP) para permitir investigação.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Não dá para responder a um ataque que ninguém viu. A tentativa de invasão só foi descoberta porque havia algum monitoramento, e esta diretriz torna isso sistemático. Logs íntegros e guardados por bastante tempo permitem reconstruir o que aconteceu, entender como o atacante agiu e servem como prova legal.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 13 -->
+        <article class="acc-item" data-cat="pessoas">
+          <button class="acc-head"><span class="acc-num">3.13</span> Terceiros, conformidade e sanções <span class="acc-tag">Pessoas</span><span class="acc-arrow">+</span></button>
+          <div class="acc-body">
+            <div class="rules">
+              <h4>Regras</h4>
+              <ul>
+                <li>Fornecedores com acesso a dados assinam <b>acordo de confidencialidade (NDA)</b> e cláusulas de segurança e LGPD.</li>
+                <li>Acesso de terceiros é temporário, monitorado e limitado ao escopo do contrato.</li>
+                <li>A empresa mantém um <b>Encarregado de Dados (DPO)</b> e o registro das operações de tratamento, conforme a LGPD.</li>
+                <li>Descumprir esta política sujeita o responsável a medidas disciplinares proporcionais (advertência, suspensão, desligamento) e às sanções legais cabíveis.</li>
+                <li>Esta política é revisada <b>anualmente</b> ou após qualquer incidente relevante.</li>
+              </ul>
+            </div>
+            <div class="why">
+              <h4>Justificativa</h4>
+              <p>Muitos ataques entram pela cadeia de fornecedores, que costumam ter acesso amplo e controles fracos. Sanções definidas dão peso à política, porque regra sem consequência vira sugestão. A revisão periódica mantém a política atualizada diante de ameaças que mudam o tempo todo.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== RESPOSTA A INCIDENTES ===== -->
+    <section class="section alt" id="incidentes">
+      <h2 class="section-title"><span>04</span> Plano de resposta a incidentes</h2>
+      <p class="section-intro">
+        Se acontecer um novo ataque, a equipe de resposta (CSIRT) segue estas fases, baseadas no NIST SP 800-61.
+        <strong>Qualquer colaborador que notar algo suspeito deve reportar imediatamente</strong> pelo canal de segurança.
+      </p>
+      <ol class="timeline">
+        <li><span class="tl-step">1</span><div><h3>Preparação</h3><p>Equipe definida, contatos atualizados, ferramentas prontas e simulações de incidente (tabletop) feitas duas vezes por ano.</p></div></li>
+        <li><span class="tl-step">2</span><div><h3>Detecção e análise</h3><p>Alertas do SIEM/EDR ou reportes de colaboradores. Classificar a gravidade e registrar tudo desde o primeiro minuto.</p></div></li>
+        <li><span class="tl-step">3</span><div><h3>Contenção</h3><p>Isolar máquinas afetadas da rede, bloquear contas comprometidas e preservar evidências. Não desligar equipamentos antes de coletar a memória.</p></div></li>
+        <li><span class="tl-step">4</span><div><h3>Erradicação</h3><p>Remover o malware e os acessos indevidos, corrigir a falha explorada e trocar credenciais expostas.</p></div></li>
+        <li><span class="tl-step">5</span><div><h3>Recuperação</h3><p>Restaurar a partir de backups limpos, monitorar de perto e voltar à operação de forma gradual.</p></div></li>
+        <li><span class="tl-step">6</span><div><h3>Lições aprendidas</h3><p>Relatório em até 2 semanas e atualização desta política. Se houver dados pessoais envolvidos, comunicar a ANPD e os titulares conforme a LGPD.</p></div></li>
+      </ol>
+    </section>
+
+    <!-- ===== FERRAMENTAS ===== -->
+    <section class="section" id="ferramentas">
+      <h2 class="section-title"><span>05</span> Ferramenta: teste sua senha</h2>
+      <div class="grid-2">
+        <div class="card">
+          <label for="pwd" class="label">Digite uma senha de exemplo</label>
+          <div class="pwd-wrap">
+            <input type="password" id="pwd" placeholder="Ex.: cafe-azul-montanha-27" autocomplete="off">
+            <button id="togglePwd" class="pwd-toggle" type="button">Mostrar</button>
+          </div>
+          <div class="meter"><div class="meter-bar" id="meterBar"></div></div>
+          <p class="meter-label" id="meterLabel">Aguardando…</p>
+          <p class="crack" id="crackTime"></p>
+          <p class="note">🔒 A análise acontece só no seu navegador. Nada é enviado. Mesmo assim, não digite sua senha real.</p>
+        </div>
+        <div class="card">
+          <h3>Requisitos da política</h3>
+          <ul class="checklist" id="checklist">
+            <li data-rule="len">Pelo menos 12 caracteres</li>
+            <li data-rule="lower">Letras minúsculas</li>
+            <li data-rule="upper">Letras maiúsculas ou palavras variadas</li>
+            <li data-rule="num">Números</li>
+            <li data-rule="sym">Símbolos ou separadores (- _ ! @ …)</li>
+            <li data-rule="common">Não está entre as senhas mais comuns</li>
+            <li data-rule="seq">Sem sequências óbvias (123, abc, qwerty)</li>
+          </ul>
+          <button class="btn btn-primary small" id="genBtn" type="button">Gerar frase-senha</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== QUIZ ===== -->
+    <section class="section alt" id="quiz">
+      <h2 class="section-title"><span>06</span> Quiz de conscientização</h2>
+      <div class="card quiz-card">
+        <div id="quizBox"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== RODAPÉ ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <p class="logo"><span class="logo-icon">◆</span> TechProz <span class="logo-tag">PSI</span></p>
+        <p class="muted">Política de Segurança da Informação. Trabalho acadêmico sobre uma empresa fictícia.</p>
+      </div>
+      <div>
+        <h4>Equipe</h4>
+        <!-- ✏️ TROQUE PELOS NOMES DA SUA EQUIPE -->
+        <ul class="team">
+          <li>Nome do Integrante 1</li>
+          <li>Nome do Integrante 2</li>
+          <li>Nome do Integrante 3</li>
+          <li>Nome do Integrante 4</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Referências</h4>
+        <ul class="refs">
+          <li>ABNT NBR ISO/IEC 27001 e 27002</li>
+          <li>NIST Cybersecurity Framework 2.0</li>
+          <li>NIST SP 800-63B e SP 800-61</li>
+          <li>CIS Critical Security Controls v8</li>
+          <li>Lei 13.709/2018 (LGPD)</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> TechProz Inc. (fictícia)</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Voltar ao topo">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
